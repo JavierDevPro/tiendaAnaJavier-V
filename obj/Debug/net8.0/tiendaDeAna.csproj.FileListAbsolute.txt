@@ -27,3 +27,4 @@
 /home/javierdev/Descargas/tiendaDeAna/obj/Debug/net8.0/tiendaDeAna.pdb
 /home/javierdev/Descargas/tiendaDeAna/obj/Debug/net8.0/tiendaDeAna.genruntimeconfig.cache
 /home/javierdev/Descargas/tiendaDeAna/obj/Debug/net8.0/ref/tiendaDeAna.dll
+/home/javierdev/Descargas/tiendaDeAna/obj/Debug/net8.0/tiendaDeAna.sourcelink.json
