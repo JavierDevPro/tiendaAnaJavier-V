@@ -28,3 +28,18 @@
 /home/javierdev/Descargas/tiendaDeAna/obj/Debug/net8.0/tiendaDeAna.genruntimeconfig.cache
 /home/javierdev/Descargas/tiendaDeAna/obj/Debug/net8.0/ref/tiendaDeAna.dll
 /home/javierdev/Descargas/tiendaDeAna/obj/Debug/net8.0/tiendaDeAna.sourcelink.json
+D:\Docs\C learning\tiendaAnaJavierVersion\TiendaDeAna\bin\Debug\net8.0\tiendaDeAna.exe
+D:\Docs\C learning\tiendaAnaJavierVersion\TiendaDeAna\bin\Debug\net8.0\tiendaDeAna.deps.json
+D:\Docs\C learning\tiendaAnaJavierVersion\TiendaDeAna\bin\Debug\net8.0\tiendaDeAna.runtimeconfig.json
+D:\Docs\C learning\tiendaAnaJavierVersion\TiendaDeAna\bin\Debug\net8.0\tiendaDeAna.dll
+D:\Docs\C learning\tiendaAnaJavierVersion\TiendaDeAna\bin\Debug\net8.0\tiendaDeAna.pdb
+D:\Docs\C learning\tiendaAnaJavierVersion\TiendaDeAna\obj\Debug\net8.0\tiendaDeAna.GeneratedMSBuildEditorConfig.editorconfig
+D:\Docs\C learning\tiendaAnaJavierVersion\TiendaDeAna\obj\Debug\net8.0\tiendaDeAna.AssemblyInfoInputs.cache
+D:\Docs\C learning\tiendaAnaJavierVersion\TiendaDeAna\obj\Debug\net8.0\tiendaDeAna.AssemblyInfo.cs
+D:\Docs\C learning\tiendaAnaJavierVersion\TiendaDeAna\obj\Debug\net8.0\tiendaDeAna.csproj.CoreCompileInputs.cache
+D:\Docs\C learning\tiendaAnaJavierVersion\TiendaDeAna\obj\Debug\net8.0\tiendaDeAna.sourcelink.json
+D:\Docs\C learning\tiendaAnaJavierVersion\TiendaDeAna\obj\Debug\net8.0\tiendaDeAna.dll
+D:\Docs\C learning\tiendaAnaJavierVersion\TiendaDeAna\obj\Debug\net8.0\refint\tiendaDeAna.dll
+D:\Docs\C learning\tiendaAnaJavierVersion\TiendaDeAna\obj\Debug\net8.0\tiendaDeAna.pdb
+D:\Docs\C learning\tiendaAnaJavierVersion\TiendaDeAna\obj\Debug\net8.0\tiendaDeAna.genruntimeconfig.cache
+D:\Docs\C learning\tiendaAnaJavierVersion\TiendaDeAna\obj\Debug\net8.0\ref\tiendaDeAna.dll
